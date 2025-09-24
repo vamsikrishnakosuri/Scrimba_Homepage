@@ -1,0 +1,121 @@
+#title-background{
+  background-image: url('/Gemini_Generated_Image_o1p5rto1p5rto1p5.png');  
+  background-size: cover;
+  height: 50vh;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  
+}
+#title-background:hover{
+  background-image: none;
+  background-image: url('dreamland.gif');
+  background-size: cover;
+
+  
+}
+
+#title{
+    font-size: 5em;
+    text-shadow: 2px 2px 50px #ffffff;
+    border: 2px solid black;
+    background-color: antiquewhite;
+    border-radius: 20px;
+    padding: 0 40px;
+    box-shadow: black 10px 4px 12px;
+    font-family: "Varela", sans-serif;
+    
+} 
+#title-tag{
+    font-size: 3em;
+    border: 2px solid black;
+    background-color: antiquewhite;
+    border-radius: 10px;
+    padding: 0 40px;
+    margin-top: 10px;
+    box-shadow: black 10px 4px 12px;
+    font-family: "Quicksand", sans-serif;
+    
+    
+    
+}
+.attractions{
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  background-color:#F1FAEE;
+  padding: 50px 0;
+  
+
+}
+.bottom-list{
+  display: flex;
+  justify-content: space-between;
+  flex-direction: row;
+  align-items: center;
+  gap: 500px;
+  text-align: center;
+  font-family: "Quicksand", sans-serif;
+ 
+  
+}
+
+
+.top-list{
+  align-items: center;
+  margin-bottom: 20px;
+  font-size: 2em;
+  font-family: "Varela", sans-serif;
+}
+
+img{
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+}
+
+img:hover{
+  transform: scale(1.1);
+  transition: transform 0.3s;
+}
+
+#guide-details{
+  display: flex;
+  justify-content: center;
+  flex-direction: row;
+  margin: 100px 0;
+  font-family: "Varela", sans-serif;
+
+}
+
+
+.Card-Image,.Card-Text{
+  display: inline-block;
+  background-color:#A8DADC ;
+  border-bottom: 8px solid #457B9D;
+  padding: 20px 20px;
+  font-family: "Quicksand", sans-serif;
+
+}
+
+#guide-details:hover .Card-Image,
+#guide-details:hover .Card-Text {
+  background-color: rgb(243, 246, 255);
+}
+
+#profile-pic{
+  width: 200px;
+  height: 200px;
+  border-radius: 20px;
+  margin: 20px;
+}
+
+.Paragraph-font{
+  font-size: 1.2em;
+  line-height: 1.5em;
+  margin-top: 10px;
+}
